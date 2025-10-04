@@ -1,0 +1,101 @@
+.card {
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px;
+  font-family: "Poppins";
+
+  &__header {
+    text-align: center;
+    padding-bottom: 40px;
+
+    .card__title {
+      font-size: 24px;
+      padding-bottom: 8px;
+    }
+
+    .card__subtitle {
+      font-size: 16px;
+      color: #aaa;
+    }
+  }
+
+  &__box {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px 0;
+  }
+
+  &__item {
+    background-color: #111;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    width: 48%;
+    height: 350px;
+    border-radius: 6px;
+    padding: 20px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin-bottom: 20px;
+    background-color: #111;
+
+    .card__item__title {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 15px 0 8px 0;
+      color: #bbb;
+    }
+  }
+
+  &__cards {
+    background-image: url("../Img/gudgets.png");
+  }
+
+  &__cards2 {
+    background-image: url("../Img/building.png");
+  }
+
+  &__cards3 {
+    background-image: url("../Img/forest.png");
+  }
+
+  &__cards4 {
+    background-image: url("../Img/deer.png");
+  }
+
+  &__description {
+    font-size: 13px;
+    color: #ddd;
+    padding: 0 0 10px ;
+  }
+
+  &__btn {
+    padding: 8px 16px;
+    background: #ffffff;
+    border: 1.5px solid #fff;
+    color: #fff;
+    border-radius: 99px;
+    color: #000;
+    font-size: 12px;
+    font-weight: 600;
+    align-self: flex-start;
+    text-align: center;
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: scale(1.1) rotate(10deg);
+      background-color: #000000;
+      color: #ffffff;
+    }
+  }
+  &__img {
+    height: 20px;
+    width: 25px;
+  }
+}
