@@ -2,21 +2,36 @@
   background-color: #000;
   color: #fff;
   padding: 40px 20px;
-  font-family: "Poppins";
+  margin: auto;
+
+  &__wrapper {
+    width: 100%;
+  }
 
   &__header {
     text-align: center;
     padding-bottom: 40px;
+  }
 
-    .card__title {
-      font-size: 24px;
-      padding-bottom: 8px;
-    }
+  &__title {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 42px;
+    text-align: center;
+    color: #ffffff;
+    padding-bottom: 8px;
+  }
 
-    .card__subtitle {
-      font-size: 16px;
-      color: #aaa;
-    }
+  &__subtitle {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 23px;
+    line-height: 30px;
+    text-align: center;
+    color: #c0c0c0;
   }
 
   &__box {
@@ -28,7 +43,7 @@
     gap: 20px 0;
   }
 
-  &__item {
+  &__box2 {
     background-color: #111;
     display: flex;
     flex-direction: column;
@@ -44,12 +59,16 @@
     margin-bottom: 20px;
     background-color: #111;
 
-    .card__item__title {
+    &__title {
+      font-style: normal;
+      font-weight: 400;
       font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 2px;
       text-transform: uppercase;
-      letter-spacing: 1.5px;
+      color: #ffffff;
       padding: 15px 0 8px 0;
-      color: #bbb;
+      font-family: "Poppins";
     }
   }
 
@@ -70,32 +89,105 @@
   }
 
   &__description {
-    font-size: 13px;
-    color: #ddd;
-    padding: 0 0 10px ;
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #c0c0c0;
+    padding: 0 0 10px;
   }
 
   &__btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     padding: 8px 16px;
     background: #ffffff;
     border: 1.5px solid #fff;
-    color: #fff;
-    border-radius: 99px;
     color: #000;
+    border-radius: 99px;
     font-size: 12px;
     font-weight: 600;
     align-self: flex-start;
     text-align: center;
-    transition: all 0.3s ease;
+    transition: all 0.5s ease;
+
+    .card__btn__text,
+    .card__circle {
+      display: inline-block;
+      transition: all 0.5s ease;
+    }
 
     &:hover {
-      transform: scale(1.1) rotate(10deg);
-      background-color: #000000;
-      color: #ffffff;
+      background-color: #000;
+      color: #fff;
+      border-color: #fff;
+      -webkit-animation: elastic 2s ease 0s 1 normal;
+      -moz-animation: elastic 2s ease 0s 1 normal;
+      -ms-animation: elastic 2s ease 0s 1 normal;
+      animation: elastic 2s ease 0s 1 normal;
+      transform: rotate(20deg);
+
+      .card__btn__text {
+        transform: translateX(-40px);
+      }
+      @-webkit-keyframes elastic {
+        0% {
+          -webkit-transform: scale(1);
+          transform: scale(1);
+        }
+        30% {
+          -webkit-transform: scaleX(1.25) scaleY(0.75);
+          transform: scaleX(1.25) scaleY(0.75);
+        }
+        40% {
+          -webkit-transform: scaleX(0.75) scaleY(1.25);
+          transform: scaleX(0.75) scaleY(1.25);
+        }
+        60% {
+          -webkit-transform: scaleX(1.15) scaleY(0.85);
+          transform: scaleX(1.15) scaleY(0.85);
+        }
+        100% {
+          -webkit-transform: scale(1);
+          transform: scale(1);
+        }
+      }
+
+      @keyframes elastic {
+        0% {
+          -ms-transform: scale(1);
+          transform: scale(1);
+        }
+        30% {
+          -ms-transform: scaleX(1.25) scaleY(0.75);
+          transform: scaleX(1.25) scaleY(0.75);
+        }
+        40% {
+          -ms-transform: scaleX(0.75) scaleY(1.25);
+          transform: scaleX(0.75) scaleY(1.25);
+        }
+        60% {
+          -ms-transform: scaleX(1.15) scaleY(0.85);
+          transform: scaleX(1.15) scaleY(0.85);
+        }
+        100% {
+          -ms-transform: scale(1);
+          transform: scale(1);
+        }
+      }
+      .card__circle {
+        transform: translateX(85px);
+        background: #ffffff;
+      }
     }
   }
-  &__img {
-    height: 20px;
-    width: 25px;
+
+  &__circle {
+    width: 32px;
+    height: 32px;
+    background-color: #000;
+    border-radius: 50%;
   }
 }

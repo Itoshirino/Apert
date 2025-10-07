@@ -1,0 +1,47 @@
+.past__wrapper {
+  width: 100%;
+  background: #000;
+  padding: 90px 90px;
+  
+}
+
+.past {
+  width: 1200px;
+  margin: auto;
+  background: #000;
+
+  &__box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  &__title {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 42px;
+    text-align: center;
+
+    color: #ffffff;
+  }
+  &__subtitle {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 30px;
+    text-align: center;
+    color: #c0c0c0;
+  }
+
+  &__img{
+    transition: all 0.3s ease;
+
+    &:hover{
+        transform: scale(1.1);
+    }
+  }
+}
